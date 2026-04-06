@@ -1,0 +1,9 @@
+# Slack Config
+SLACK_BOT_TOKEN=xoxb-your-bot-token
+SLACK_APP_TOKEN=xapp-your-app-token
+
+# Google Sheets Config
+SPREADSHEET_ID=your-google-sheet-id
+SHEET_NAME=Sheet1
+
+# OpenCode / Local LLM Config (Giả định dùng Ollama hoặc API tương đương)
